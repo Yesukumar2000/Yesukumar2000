@@ -31,7 +31,7 @@
 <td align="center" width="25%"><h3>2+</h3>Years<br><sub>Professional Experience</sub></td>
 <td align="center" width="25%"><h3>60+</h3>Repositories<br><sub>On GitHub</sub></td>
 <td align="center" width="25%"><h3>50+</h3>Projects<br><sub>Built & Shipped</sub></td>
-<td align="center" width="25%"><h3>🦈</h3>Pull Shark<br><sub>GitHub Achievement</sub></td>
+<td align="center" width="25%"><h3>3</h3>Companies<br><sub>Techland · LSN · Guna</sub></td>
 </tr>
 </table>
 
@@ -107,7 +107,19 @@ range when a feature needs to go all the way down to the database.
 
 <table>
 <tr>
-<td width="50%" valign="top">
+<td width="33%" valign="top">
+
+### 🏢 Techland IT Solutions
+**Full Stack Developer** · `Current`
+
+<!-- TODO: replace these bullets with your actual work -->
+- [Project / product you're working on]
+- [Key feature you built]
+- [Tech or architecture decision you owned]
+- [Impact — performance, users, delivery]
+
+</td>
+<td width="33%" valign="top">
 
 ### 🏢 LSN Software Pvt Ltd
 **Frontend Developer**
@@ -121,7 +133,7 @@ Built and maintained **IntellaSphere**, a production digital marketing platform.
 - Built **responsive dashboards** that hold up from mobile to widescreen
 
 </td>
-<td width="50%" valign="top">
+<td width="33%" valign="top">
 
 ### 🏢 Guna Technologies
 **MERN Stack Developer**
