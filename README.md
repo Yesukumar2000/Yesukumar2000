@@ -1,149 +1,291 @@
-👋 Hi, I'm Yesu Kumar Bhuvanagiri
-
+<!-- ================= BANNER ================= -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:111827,50:06B6D4,100:4F46E5&height=220&section=header&text=Yesu%20Kumar%20Bhuvanagiri&fontSize=42&fontColor=ffffff&desc=Frontend%20Engineer%20|%20React.js%20|%20Next.js%20|%20MERN%20Stack&descSize=18"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:111827,50:06B6D4,100:4F46E5&height=220&section=header&text=Yesu%20Kumar%20Bhuvanagiri&fontSize=42&fontColor=ffffff&fontAlignY=34&desc=Frontend%20Engineer%20%7C%20React.js%20%7C%20Next.js%20%7C%20MERN%20Stack&descAlignY=54&descSize=18&animation=fadeIn" alt="banner" />
 </p>
 
 <p align="center">
-Frontend Developer with **2+ years of professional experience** building scalable, responsive and production-ready web applications.
+  <a href="https://yesukumar-portfolio.vercel.app">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=06B6D4&center=true&vCenter=true&width=580&lines=Frontend+Engineer+%C2%B7+React.js+%7C+Next.js;2%2B+years+building+production+web+apps;TypeScript+%C2%B7+Node+%C2%B7+PostgreSQL+%C2%B7+MongoDB;Great+UX+isn't+accidental+%E2%80%94+it's+engineered." alt="typing" />
+  </a>
 </p>
 
-🚀 About Me
+<!-- ================= CTA ================= -->
+<p align="center">
+  <a href="https://yesukumar-portfolio.vercel.app"><img src="https://img.shields.io/badge/Portfolio-06B6D4?style=for-the-badge&logo=vercel&logoColor=white" /></a>
+  <a href="https://linkedin.com/in/yesukumarb"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+  <a href="mailto:kumaryesu2000@gmail.com"><img src="https://img.shields.io/badge/Hire_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+  <a href="https://github.com/Yesukumar2000?tab=repositories"><img src="https://img.shields.io/badge/GitHub-111827?style=for-the-badge&logo=github&logoColor=white" /></a>
+</p>
 
-💼 Frontend Engineer specializing in React.js & Next.js
+<p align="center">
+  <img src="https://img.shields.io/badge/Open_to-Frontend_%7C_React.js_%7C_MERN-4F46E5?style=flat-square" />
+  <img src="https://img.shields.io/badge/Location-India%20%F0%9F%87%AE%F0%9F%87%B3-111827?style=flat-square" />
+  <img src="https://komarev.com/ghpvc/?username=Yesukumar2000&label=Profile%20Views&color=06B6D4&style=flat-square" />
+</p>
 
-⚡ Strong experience with MERN Stack
+<br>
 
-🎨 Passionate about UI/UX and performance
+<!-- ================= SNAPSHOT ================= -->
+<table align="center">
+<tr>
+<td align="center" width="25%"><h3>2+</h3>Years<br><sub>Professional Experience</sub></td>
+<td align="center" width="25%"><h3>60+</h3>Repositories<br><sub>On GitHub</sub></td>
+<td align="center" width="25%"><h3>50+</h3>Projects<br><sub>Built & Shipped</sub></td>
+<td align="center" width="25%"><h3>🦈</h3>Pull Shark<br><sub>GitHub Achievement</sub></td>
+</tr>
+</table>
 
-🌍 Open to Frontend / React.js / MERN opportunities
+<br>
 
-📍 India
+---
 
-🛠 Tech Stack
+## 🚀 About Me
 
-Frontend
+> **Great user experiences aren't accidental — they're engineered.**
 
-React.js
+Frontend Engineer with **2+ years of professional experience** building scalable, responsive and
+production-ready web applications. I specialize in **React.js and Next.js**, with full MERN-stack
+range when a feature needs to go all the way down to the database.
 
-Next.js
+- 💼 Frontend Engineer specializing in **React.js & Next.js**
+- ⚡ Strong hands-on experience across the **MERN stack**
+- 🎨 Deeply invested in **UI/UX quality and performance**
+- 🚢 Shipped **live production platforms** used by real customers
+- 🌍 Open to **Frontend / React.js / MERN** opportunities
+- 📍 Based in **India**
 
-JavaScript (ES6+)
+<br>
 
-TypeScript
+---
 
-Redux
+## 🛠 Tech Stack
 
-HTML5
+<table>
+<tr>
+<td valign="top" width="50%">
 
-CSS3
+#### ⚛️ Frontend
+<img src="https://skillicons.dev/icons?i=react,nextjs,ts,js,redux,html,css&perline=7" />
 
-Tailwind CSS
+`React.js` `Next.js` `TypeScript` `JavaScript (ES6+)` `Redux` `HTML5` `CSS3`
 
-Material UI
+</td>
+<td valign="top" width="50%">
 
-Bootstrap
+#### 🎨 Styling & Motion
+<img src="https://skillicons.dev/icons?i=tailwind,materialui,bootstrap,figma&perline=4" />
 
-Framer Motion
+`Tailwind CSS` `Material UI` `Bootstrap` `Framer Motion` `Responsive Design`
 
-Backend
+</td>
+</tr>
+<tr>
+<td valign="top" width="50%">
 
-Node.js
+#### 🗄️ Backend & Database
+<img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,postgres,mysql,sequelize&perline=6" />
 
-Express.js
+`Node.js` `Express.js` `MongoDB` `PostgreSQL` `MySQL` `Sequelize` `REST APIs` `JWT Auth`
 
-MongoDB
+</td>
+<td valign="top" width="50%">
 
-PostgreSQL
+#### 🚀 Tools & Platforms
+<img src="https://skillicons.dev/icons?i=git,github,vscode,postman,vite,aws,vercel,netlify&perline=8" />
 
-MySQL
+`Git` `GitHub` `VS Code` `Postman` `Vite` `AWS S3` `Razorpay` `EmailJS` `Vercel` `Netlify`
 
-Sequelize
+</td>
+</tr>
+</table>
 
-REST APIs
+<br>
 
-JWT Authentication
+---
 
-Tools
+## 💼 Professional Experience
 
-Git • GitHub • VS Code • Postman • Vite • AWS S3 • Razorpay • EmailJS • Vercel • Netlify
+<table>
+<tr>
+<td width="50%" valign="top">
 
-💼 Professional Experience
+### 🏢 LSN Software Pvt Ltd
+**Frontend Developer**
 
-LSN Software Pvt Ltd
+Built and maintained **IntellaSphere**, a production digital marketing platform.
 
-Frontend Developer
+- Developed the platform's core frontend in React.js
+- Designed a **reusable component library** for consistent UI across modules
+- Integrated REST APIs and handled state across complex views
+- Implemented **authentication** and protected routing
+- Built **responsive dashboards** that hold up from mobile to widescreen
 
-Developed Digital Marketing Platform (IntellaSphere)
+</td>
+<td width="50%" valign="top">
 
-Built reusable React components
+### 🏢 Guna Technologies
+**MERN Stack Developer**
 
-API integrations
+Delivered multiple client-facing platforms end to end.
 
-Authentication
+- **Ecommerce Platform** — catalog, cart, checkout, payments
+- **Investor Website** — content-driven marketing site
+- **Ride Sharing Platform** — booking and matching flows
+- **Admin Dashboard** — operations, analytics and content control
+- Designed and consumed **REST APIs** across all of the above
 
-Responsive dashboards
+</td>
+</tr>
+</table>
 
-Guna Technologies
+<br>
 
-MERN Stack Developer
+---
 
-Ecommerce Platform
+## 🚀 Featured Projects
 
-Investor Website
+<table>
+<tr>
+<td width="50%" valign="top">
 
-Ride Sharing Platform
+### 🌐 IntellaSphere
+**Production Digital Marketing Platform**
 
-Admin Dashboard
+A live SaaS platform for managing digital marketing campaigns — reusable React architecture,
+authenticated dashboards, and heavy API integration.
 
-REST APIs
+`React.js` · `REST APIs` · `Authentication` · `Dashboards`
 
-🚀 Featured Projects
+<sub>🏢 Built at LSN Software Pvt Ltd</sub>
 
-IntellaSphere
+</td>
+<td width="50%" valign="top">
 
-Production Digital Marketing Platform
+### 🛍️ ZestFindz
+**Modern Ecommerce Platform**
 
-ZestFindz
+Full commerce experience from product discovery to checkout, with an admin layer for inventory
+and order management.
 
-Modern Ecommerce Platform
+`React.js` · `Node.js` · `MongoDB` · `Payments`
 
-Ride Sharing Platform
+<sub>🏢 Built at Guna Technologies</sub>
 
-Investor Platform
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 
-College Portal
+### 🚗 Ride Sharing Platform
+**Booking & Trip Management**
 
-React + Node + MongoDB + Razorpay
+Rider and driver flows, live booking states, and an operations dashboard behind it.
 
-Personal Portfolio
+`React.js` · `Node.js` · `Express` · `REST APIs`
 
-React 19 + Vite + Framer Motion
+<sub>🏢 Built at Guna Technologies</sub>
 
-🏆 Achievements
+</td>
+<td width="50%" valign="top">
 
-2+ Years Professional Experience
+### 📈 Investor Platform
+**Corporate Investor Website**
 
-60+ GitHub Repositories
+Content-driven, performance-focused marketing site built for credibility and fast load times.
 
-50+ Projects
+`React.js` · `Responsive Design` · `SEO`
 
-Pull Shark Badge
+<sub>🏢 Built at Guna Technologies</sub>
 
-Production Experience
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 
-📊 GitHub Stats
+### 🎓 College Portal
+**Multi-Role Academic System**
 
-Replace this section with your preferred GitHub Readme Stats cards.
+Separate Principal and Student logins with password recovery, semester marks, hall tickets, fee
+receipts and **live Razorpay payments**.
 
-📫 Connect
+`React` · `Node` · `MongoDB` · `Razorpay`
 
-Portfolio: https://yesukumar-portfolio.vercel.app
+[**▶ Live Demo**](https://college-portal-stcd.vercel.app) · [Source](https://github.com/Yesukumar2000/college-portal)
 
-LinkedIn: https://linkedin.com/in/yesukumarb
+</td>
+<td width="50%" valign="top">
 
-GitHub: https://github.com/Yesukumar2000
+### 💻 Personal Portfolio
+**What I do with a blank canvas**
 
-Email: kumaryesu2000@gmail.com
+Scroll-triggered Framer Motion animations, animated SVG skill charts, and a working EmailJS
+contact form.
 
-"Great user experiences aren't accidental—they're engineered."
+`React 19` · `Vite` · `Framer Motion`
+
+[**▶ Live Demo**](https://yesukumar-portfolio.vercel.app) · [Source](https://github.com/Yesukumar2000/YesuKumar-portfolio)
+
+</td>
+</tr>
+</table>
+
+<p align="center"><sub><i>Plus 55+ more repositories — <a href="https://github.com/Yesukumar2000?tab=repositories">browse everything</a></i></sub></p>
+
+<br>
+
+---
+
+## 🏆 Achievements
+
+<p align="center">
+  <img src="https://img.shields.io/badge/2%2B_Years-Professional_Experience-06B6D4?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/60%2B-GitHub_Repositories-4F46E5?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/50%2B-Projects_Built-111827?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/%F0%9F%A6%88-Pull_Shark_Badge-06B6D4?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/%E2%9C%94-Production_Experience-4F46E5?style=for-the-badge" />
+</p>
+
+<br>
+
+---
+
+## 📊 GitHub Stats
+
+<p align="center">
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=Yesukumar2000&show_icons=true&theme=tokyonight&hide_border=true&title_color=06B6D4&icon_color=06B6D4&bg_color=111827" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Yesukumar2000&layout=compact&theme=tokyonight&hide_border=true&title_color=06B6D4&bg_color=111827&langs_count=8" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Yesukumar2000&theme=tokyonight&hide_border=true&background=111827&ring=06B6D4&fire=4F46E5&currStreakLabel=06B6D4" />
+</p>
+
+<p align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=Yesukumar2000&theme=algolia&no-frame=true&no-bg=true&column=6&margin-w=8&margin-h=8" />
+</p>
+
+<br>
+
+---
+
+## 📫 Connect
+
+<p align="center">
+  <b>Open to Frontend / React.js / MERN Stack opportunities.</b><br>
+  <sub>Happy to walk through any project above, or talk through how I'd approach yours.</sub>
+</p>
+
+<p align="center">
+  <a href="https://yesukumar-portfolio.vercel.app"><img src="https://img.shields.io/badge/Portfolio-06B6D4?style=for-the-badge&logo=vercel&logoColor=white" /></a>
+  <a href="https://linkedin.com/in/yesukumarb"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+  <a href="https://github.com/Yesukumar2000"><img src="https://img.shields.io/badge/GitHub-111827?style=for-the-badge&logo=github&logoColor=white" /></a>
+  <a href="mailto:kumaryesu2000@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+</p>
+
+<p align="center">
+  <i>"Great user experiences aren't accidental — they're engineered."</i>
+</p>
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:4F46E5,50:06B6D4,100:111827&height=120&section=footer" />
+</p>
