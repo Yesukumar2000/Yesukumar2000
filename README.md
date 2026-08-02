@@ -102,55 +102,83 @@ range when a feature needs to go all the way down to the database.
 <br>
 
 ---
-
 ## 💼 Professional Experience
 
 <table>
 <tr>
-<td width="33%" valign="top">
 
-### 🏢 Techland IT Solutions
-**Full Stack Developer** · `Current`
-
-<!-- TODO: replace these bullets with your actual work -->
-- [Project / product you're working on]
-- [Key feature you built]
-- [Tech or architecture decision you owned]
-- [Impact — performance, users, delivery]
-
-</td>
 <td width="33%" valign="top">
 
 ### 🏢 LSN Software Pvt Ltd
 **Frontend Developer**
 
-Built and maintained **IntellaSphere**, a production digital marketing platform.
+Built and maintained **IntellaSphere**, a production-ready Digital Marketing Platform.
 
-- Developed the platform's core frontend in React.js
-- Designed a **reusable component library** for consistent UI across modules
-- Integrated REST APIs and handled state across complex views
-- Implemented **authentication** and protected routing
-- Built **responsive dashboards** that hold up from mobile to widescreen
+#### Key Contributions
+- Developed scalable and reusable React.js components.
+- Integrated REST APIs across multiple modules.
+- Implemented authentication and protected routing.
+- Built responsive dashboards and admin interfaces.
+- Optimized application performance and user experience.
+- Collaborated with designers and backend developers.
+
+#### Tech Stack
+`React.js` `JavaScript` `REST APIs` `Tailwind CSS` `Git`
 
 </td>
+
 <td width="33%" valign="top">
 
 ### 🏢 Guna Technologies
 **MERN Stack Developer**
 
-Delivered multiple client-facing platforms end to end.
+Contributed to the development of the **Cowells E-Commerce Application**, working across both frontend and backend modules.
 
-- **Ecommerce Platform** — catalog, cart, checkout, payments
-- **Investor Website** — content-driven marketing site
-- **Ride Sharing Platform** — booking and matching flows
-- **Admin Dashboard** — operations, analytics and content control
-- Designed and consumed **REST APIs** across all of the above
+#### Key Contributions
+- Developed responsive user interfaces using React.js.
+- Built reusable UI components for the e-commerce platform.
+- Integrated REST APIs for products, users, and authentication.
+- Developed backend APIs using Node.js and Express.js.
+- Worked with MongoDB for data management and CRUD operations.
+- Fixed bugs, improved application performance, and collaborated with the development team.
+
+#### Tech Stack
+`React.js` `Node.js` `Express.js` `MongoDB` `JavaScript` `REST APIs` `Git`
 
 </td>
+
+<td width="33%" valign="top">
+
+### 🏢 Techland IT Solutions
+**Full Stack Developer**
+
+Worked on multiple production-grade web applications for clients across e-commerce, ride-sharing, education, and enterprise domains.
+
+#### Projects
+- 🛍️ ZestFindz – E-Commerce Platform
+- 🚗 PoolPal – Ride Sharing Platform
+- 🚙 YuvaRide – Ride Sharing Platform
+- ♻️ Scrap Management Platform
+- 🎓 College Website
+- 📚 Learning Management System (LMS)
+
+#### Key Contributions
+- Developed scalable frontend applications using React.js and Next.js.
+- Built reusable UI components for faster feature development.
+- Integrated REST APIs and managed application state.
+- Developed backend modules using Node.js and Express.js.
+- Worked with PostgreSQL and database-driven applications.
+- Implemented authentication, authorization, and protected routes.
+- Fixed production issues, optimized performance, and enhanced user experience.
+- Collaborated with cross-functional teams to deliver production-ready features.
+
+#### Tech Stack
+`React.js` `Next.js` `Node.js` `Express.js` `PostgreSQL` `Tailwind CSS` `REST APIs` `Git`
+
+</td>
+
 </tr>
 </table>
-
-<br>
 
 ---
 
